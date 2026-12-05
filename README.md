@@ -3,6 +3,8 @@
 Aplikasi kamus desktop sederhana yang dibuat menggunakan **Java Swing** dan struktur data **`HashMap`**. Program ini merupakan implementasi tugas Struktur Data (Pertemuan 12).
 
 ## Daftar Anggota Kelompok
+- Rahmat Hadi Wijaya - 202510370110171
+- Raditya Putra Widiarso - 202510370110208
 
 ## Fitur
 
