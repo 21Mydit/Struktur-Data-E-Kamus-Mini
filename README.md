@@ -131,5 +131,5 @@ Berikut adalah dokumentasi tampilan dari program Kamus Mini.
 
 ---
 
-Dibuat untuk memenuhi tugas praktikum/mata kuliah Struktur Data.
+Dibuat untuk memenuhi tugas mata kuliah Struktur Data.
 
