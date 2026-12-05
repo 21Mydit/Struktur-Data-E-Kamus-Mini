@@ -1,0 +1,1 @@
+# Struktur-Data-E-Kamus-Mini
