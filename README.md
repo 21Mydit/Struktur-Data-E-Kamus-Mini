@@ -108,7 +108,7 @@ Method `put(key, value)` digunakan untuk menyimpan pasangan data. Method `get(ke
 
 ## Dokumentasi Tampilan
 
-Tambahkan screenshot hasil program pada folder `screenshot`, kemudian gunakan gambar tersebut di bagian ini.
+Berikut adalah dokumentasi tampilan dari program Kamus Mini.
 
 ### Tampilan awal
 
@@ -132,3 +132,4 @@ Tambahkan screenshot hasil program pada folder `screenshot`, kemudian gunakan ga
 ---
 
 Dibuat untuk memenuhi tugas praktikum/mata kuliah Struktur Data.
+
