@@ -112,15 +112,15 @@ Berikut adalah dokumentasi tampilan dari program Kamus Mini.
 
 ### Tampilan awal
 
-![Tampilan awal aplikasi](screenshot/tampilan-awal.png)
+![Tampilan awal aplikasi](ScreenShot/tampilan-awal.png)
 
 ### Hasil pencarian
 
-![Hasil pencarian](screenshot/hasil-pencarian.png)
+![Hasil pencarian](ScreenShot/hasil-pencarian.png)
 
 ### Kata tidak ditemukan
 
-![Peringatan kata tidak ditemukan](screenshot/kata-tidak-ditemukan.png)
+![Peringatan kata tidak ditemukan](ScreenShot/kata-tidak-ditemukan.png)
 
 ## Informasi Tugas
 
