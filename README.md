@@ -2,6 +2,8 @@
 
 Aplikasi kamus desktop sederhana yang dibuat menggunakan **Java Swing** dan struktur data **`HashMap`**. Program ini merupakan implementasi tugas Struktur Data (Pertemuan 12).
 
+## Daftar Anggota Kelompok
+
 ## Fitur
 
 - Mencari terjemahan kosakata Bahasa Inggris ke Bahasa Indonesia.
